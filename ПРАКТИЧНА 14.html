@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Практична робота №14 — Flexbox</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px;
+      background: #f0f0f0;
+    }
+
+    h2 {
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    /* ===== Загальні стилі ===== */
+    .center-page {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      width: 50px;
+      height: 50px;
+      background: coral;
+      color: white;
+      font-size: 28px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ===== Завдання 1 ===== */
+    .task1-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 50%;
+      height: 150px;
+      background: lightblue;
+    }
+
+    .task1-container .box {
+      margin: 10px;
+    }
+
+    /* ===== Завдання 2 ===== */
+    .task2-container {
+      display: flex;
+      justify-content: space-between;
+      width: 80%;
+      padding: 20px;
+      background: lightgreen;
+      margin: auto;
+    }
+
+    /* ===== Завдання 3 ===== */
+    .task3-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 200px;
+      padding: 20px;
+      background: lightyellow;
+      margin: auto;
+    }
+
+    .task3-container .box {
+      margin: 5px 0;
+    }
+
+    /* ===== Завдання 4 ===== */
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #333333;
+      padding: 20px;
+    }
+
+    .logo {
+      color: white;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links-item {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+    }
+
+    .nav-links-item:hover {
+      background: #575757;
+      border-radius: 5px;
+    }
+
+    /* ===== Завдання 5 ===== */
+    .profile-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 40px;
+    }
+
+    .profile-card {
+      width: 300px;
+      background: white;
+      padding: 30px 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    .profile-image {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .profile-name {
+      font-size: 28px;
+      color: #333333;
+      margin: 0;
+    }
+
+    .profile-description {
+      font-size: 14px;
+      color: #777777;
+      margin: 10px 0;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .social-link {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .social-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== Завдання 1 ===== -->
+  <h2>Завдання 1. Вирівнювання по центру</h2>
+  <div class="center-page">
+    <div class="task1-container">
+      <div class="box">1</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+    </div>
+  </div>
+
+  <!-- ===== Завдання 2 ===== -->
+  <h2>Завдання 2. Рівний простір між елементами</h2>
+  <div class="task2-container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+  </div>
+
+  <!-- ===== Завдання 3 ===== -->
+  <h2>Завдання 3. Розміщення у стовпчик</h2>
+  <div class="task3-container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+  </div>
+
+  <!-- ===== Завдання 4 ===== -->
+  <h2>Завдання 4. Навігаційна панель</h2>
+  <nav class="nav">
+    <div class="logo">Логотип</div>
+    <div class="nav-links">
+      <a href="#" class="nav-links-item">Головна</a>
+      <a href="#" class="nav-links-item">Про нас</a>
+      <a href="#" class="nav-links-item">Послуги</a>
+      <a href="#" class="nav-links-item">Контакти</a>
+    </div>
+  </nav>
+
+  <!-- ===== Завдання 5 ===== -->
+  <h2>Завдання 5. Картка профілю</h2>
+  <div class="profile-wrapper">
+    <div class="profile-card">
+      <img src="cat.jpg" alt="Фото профілю" class="profile-image">
+
+      <h2 class="profile-name">Ім'я Користувача</h2>
+      <p class="profile-description">
+        Короткий опис профілю користувача.
+      </p>
+
+      <div class="social-links">
+        <a href="#" class="social-link">Facebook</a>
+        <a href="#" class="social-link">Twitter</a>
+        <a href="#" class="social-link">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
